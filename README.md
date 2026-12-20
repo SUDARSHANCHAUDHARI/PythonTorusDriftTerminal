@@ -1,6 +1,8 @@
 # PythonTorusDriftTerminal
 
-**Web version:** (not deployed yet)
+**Web version:** https://torusdrift-three.sudarshantechlabs.com
+
+**Project page:** https://torusdrift-py.sudarshantechlabs.com
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3](https://img.shields.io/badge/python-3-blue) ![Terminal](https://img.shields.io/badge/platform-terminal-lightgrey)
 
