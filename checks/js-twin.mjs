@@ -21,7 +21,7 @@ function fail2(msg) {
   console.error(msg);
   process.exit(2);
 }
-if (!existsSync(page)) fail2(`Twin page not found: ${page}\nCheck out ThreeJSTorusDrift next to PythonProjects (sudarshan_repos/ThreeJS/).`);
+if (!existsSync(page)) fail2(`Twin page not found: ${page}\nCheck out ThreeJSTorusDrift at ../../ThreeJS/ThreeJSTorusDrift, relative to this repository.`);
 if (!existsSync(vendor)) fail2(`three.js r170 not found: ${vendor}\nFetch it as ThreeJSTorusDrift/AGENTS.md says (checks/vendor/ is gitignored there).`);
 const THREE = await import(vendor);
 const three = readFileSync(vendor, 'utf8');
